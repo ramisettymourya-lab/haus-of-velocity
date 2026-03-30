@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sleek Sports Car</title>
+  <link rel="stylesheet" href="phase2.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">Haus of Velocity</div>
+    <nav class="nav">
+      <a href="#hero">Home</a>
+      <a href="#models">Models</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile nav -->
+  <nav class="nav-mobile" id="nav-mobile">
+    <a href="#hero">Home</a>
+    <a href="#models">Models</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <img src="B.Back.jpg" alt="XR‑01 Midnight Silver sports car">
+    <div class="hero-content">
+      <p class="tagline">Next‑Gen Performance</p>
+      <h1>Unleash the <span>Velocity</span></h1>
+      <p class="hero-text">
+        A futuristic sports car with razor‑sharp aerodynamics, electric power, and
+        track‑ready control — engineered for those who refuse to slow down.
+      </p>
+      <div class="hero-actions">
+        <a href="#models" class="btn primary">Explore Models</a>
+        <a href="#features" class="btn ghost">View Specs</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="value">2.7s</span>
+          <span class="label">0‑100 km/h</span>
+        </div>
+        <div class="stat">
+          <span class="value">340</span>
+          <span class="label">Top Speed km/h</span>
+        </div>
+        <div class="stat">
+          <span class="value">700</span>
+          <span class="label">Range km</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="glass-card">
+        <div class="car-highlight">
+          <span class="pill">XR‑01 Concept</span>
+          <h2>Track Red Edition</h2>
+          <p>Lightweight carbon body, adaptive aero, and dual‑motor powertrain.</p>
+          <div class="mini-stats">
+            <span>AWD</span>
+            <span>1,050 HP</span>
+            <span>Carbon‑Ceramic</span>
+          </div>
+        </div>
+        <div class="glow"></div>
+      </div>
+      <div class="hero-orbit"></div>
+      <div class="hero-orbit hero-orbit-2"></div>
+    </div>
+  </section>
+
+  <!-- Models Carousel -->
+  <section class="models" id="models">
+    <div class="section-heading">
+      <p class="eyebrow">Choose your machine</p>
+      <h2>Featured Models</h2>
+    </div>
+
+    <div class="carousel">
+      <button class="carousel-btn prev" id="prev-btn">&#10094;</button>
+
+      <div class="carousel-track" id="carousel-track">
+        <!-- Slide 1 -->
+        <article class="card">
+  <a href="https://cars.mclaren.com/gl_en/legacy/765lt" style="text-decoration: none; color: inherit; display: block;">
+    <div class="card-tag">XR‑01</div>
+    <img src="McLaren.jpg" alt="XR‑01 Hypercar sports car" class="card-img">
+    <h3>Midnight Silver</h3>
+    <p class="card-text">
+      Pure performance for the street — tuned suspension, rear active wing, and instant torque.
+    </p>
+    <ul class="card-specs">
+      <li>0‑100 km/h in 2.9s</li>
+      <li>Top speed 320 km/h</li>
+      <li>Dual‑motor AWD</li>
+    </ul>
+    <button class="card-btn">McLaren 765lt</button>
+
+  </a> </article>
+        <!-- Slide 2 -->
+        <article class="card">
+  <a href="https://www.bmw.in/en/all-models/m-series/m8-coupe/2022/bmw-M8.html" style="text-decoration: none; color: inherit; display: block;">
+    <div class="card-tag">XR‑01</div>
+    <img src="B.Back.jpg" alt="XR‑01 MoonLight sports car" class="card-img">
+    <h3>MoonLight</h3>
+    <p class="card-text">
+      Pure performance for the street — tuned suspension, rear active wing, and instant torque.
+    </p>
+    <ul class="card-specs">
+      <li>0‑100 km/h in 2.9s</li>
+      <li>Top speed 320 km/h</li>
+      <li>Dual‑motor AWD</li>
+    </ul>
+    <button class="card-btn">BMW M8Competetion
+    </button>
+
+        <!-- Slide 3 -->
+        <article class="card">
+  <a href="https://www.mercedes-amg.com/en/g-class-suv" style="text-decoration: none; color: inherit; display: block;">
+    <div class="card-tag">XR‑01</div>
+    <img src="G wagon Right Front.jpg" alt="XR‑01 Big BOYY sports car" class="card-img">
+    <h3>BIG BOY</h3>
+    <p class="card-text">
+      Pure performance for the street — tuned suspension, rear active wing, and instant torque.
+    </p>
+    <ul class="card-specs">
+      <li>0‑100 km/h in 2.9s</li>
+      <li>Top speed 320 km/h</li>
+      <li>Dual‑motor AWD</li>
+    </ul>
+    <button class="card-btn">AMG G-63</button>
+        <!-- Slide 4 -->
+        <article class="card">
+  <a href="https://www.lamborghini.com/en-en/models/revuelto#val-ht" style="text-decoration: none; color: inherit; display: block;">
+    <div class="card-tag">XR‑01</div>
+    <img src="Top Lambo.jpg" alt="XR‑01 GTsports car" class="card-img">
+    <h3>MC Queen </h3>
+    <p class="card-text">
+      Pure performance for the street — tuned suspension, rear active wing, and instant torque.
+    </p>
+    <ul class="card-specs">
+      <li>0‑100 km/h in 2.9s</li>
+      <li>Top speed 320 km/h</li>
+      <li>Dual‑motor AWD</li>
+    </ul>
+    <button class="card-btn"> Revuelto 63</button>
+      </div>
+
+      <button class="carousel-btn next" id="next-btn">&#10095;</button>
+    </div>
+
+    <div class="carousel-dots" id="carousel-dots"></div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="section-heading">
+      <p class="eyebrow">Engineered to thrill</p>
+      <h2>Core Features</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>Electric Powertrain</h3>
+        <p>
+          Dual performance motors deliver instant torque with zero lag and razor‑sharp throttle response.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>Adaptive Aero</h3>
+        <p>
+          Active spoilers, vents, and diffusers dynamically shape airflow for max grip at any speed.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>Smart Cabin</h3>
+        <p>
+          Driver‑centric cockpit with AR HUD, haptic feedback wheel, and over‑the‑air upgrades.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>Track Intelligence</h3>
+        <p>
+          Lap telemetry, tire temperature monitoring, and real‑time coaching built into the dash.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div>
+        <p class="eyebrow">Ready to feel the speed?</p>
+        <h2>  Welcome to your Garage</h2>
+        <p class="contact-text">
+          Limited early‑access slots available in select cities. Feel your Midnight Motive! 
+        </p>
+      </div>
+      <form class="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="RMK" required />
+          <input type="email" placeholder="RACE TRACK" required />
+        </div>
+        <div class="form-row">
+          <input type="text" placeholder="City" />
+          <input type="tel" placeholder="VEHICLE NO" />
+        </div>
+        <textarea rows="3" placeholder="Preferred date / track / notes"></textarea>
+        <button type="submit" class="btn primary full">Ready to Race...</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 VelocityXR. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Support</a>
+    </div>
+  </footer>
+
+  <script src="phase3.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sleek Sports Car</title>
+  <link rel="stylesheet" href="phase2.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">Haus of Velocity</div>
+    <nav class="nav">
+      <a href="#hero">Home</a>
+      <a href="#models">Models</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile nav -->
+  <nav class="nav-mobile" id="nav-mobile">
+    <a href="#hero">Home</a>
+    <a href="#models">Models</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <img src="B.Back.jpg" alt="XR‑01 Midnight Silver sports car">
+    <div class="hero-content">
+      <p class="tagline">Next‑Gen Performance</p>
+      <h1>Unleash the <span>Velocity</span></h1>
+      <p class="hero-text">
+        A futuristic sports car with razor‑sharp aerodynamics, electric power, and
+        track‑ready control — engineered for those who refuse to slow down.
+      </p>
+      <div class="hero-actions">
+        <a href="#models" class="btn primary">Explore Models</a>
+        <a href="#features" class="btn ghost">View Specs</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="value">2.7s</span>
+          <span class="label">0‑100 km/h</span>
+        </div>
+        <div class="stat">
+          <span class="value">340</span>
+          <span class="label">Top Speed km/h</span>
+        </div>
+        <div class="stat">
+          <span class="value">700</span>
+          <span class="label">Range km</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="glass-card">
+        <div class="car-highlight">
+          <span class="pill">XR‑01 Concept</span>
+          <h2>Track Red Edition</h2>
+          <p>Lightweight carbon body, adaptive aero, and dual‑motor powertrain.</p>
+          <div class="mini-stats">
+            <span>AWD</span>
+            <span>1,050 HP</span>
+            <span>Carbon‑Ceramic</span>
+          </div>
+        </div>
+        <div class="glow"></div>
+      </div>
+      <div class="hero-orbit"></div>
+      <div class="hero-orbit hero-orbit-2"></div>
+    </div>
+  </section>
+
+  <!-- Models Carousel -->
+  <section class="models" id="models">
+    <div class="section-heading">
+      <p class="eyebrow">Choose your machine</p>
+      <h2>Featured Models</h2>
+    </div>
+
+    <div class="carousel">
+      <button class="carousel-btn prev" id="prev-btn">&#10094;</button>
+
+      <div class="carousel-track" id="carousel-track">
+        <!-- Slide 1 -->
+        <article class="card">
+  <a href="https://cars.mclaren.com/gl_en/legacy/765lt" style="text-decoration: none; color: inherit; display: block;">
+    <div class="card-tag">XR‑01</div>
+    <img src="McLaren.jpg" alt="XR‑01 Hypercar sports car" class="card-img">
+    <h3>Midnight Silver</h3>
+    <p class="card-text">
+      Pure performance for the street — tuned suspension, rear active wing, and instant torque.
+    </p>
+    <ul class="card-specs">
+      <li>0‑100 km/h in 2.9s</li>
+      <li>Top speed 320 km/h</li>
+      <li>Dual‑motor AWD</li>
+    </ul>
+    <button class="card-btn">McLaren 765lt</button>
+
+  </a> </article>
+        <!-- Slide 2 -->
+        <article class="card">
+  <a href="https://www.bmw.in/en/all-models/m-series/m8-coupe/2022/bmw-M8.html" style="text-decoration: none; color: inherit; display: block;">
+    <div class="card-tag">XR‑01</div>
+    <img src="B.Back.jpg" alt="XR‑01 MoonLight sports car" class="card-img">
+    <h3>MoonLight</h3>
+    <p class="card-text">
+      Pure performance for the street — tuned suspension, rear active wing, and instant torque.
+    </p>
+    <ul class="card-specs">
+      <li>0‑100 km/h in 2.9s</li>
+      <li>Top speed 320 km/h</li>
+      <li>Dual‑motor AWD</li>
+    </ul>
+    <button class="card-btn">BMW M8Competetion
+    </button>
+
+        <!-- Slide 3 -->
+        <article class="card">
+  <a href="https://www.mercedes-amg.com/en/g-class-suv" style="text-decoration: none; color: inherit; display: block;">
+    <div class="card-tag">XR‑01</div>
+    <img src="G wagon Right Front.jpg" alt="XR‑01 Big BOYY sports car" class="card-img">
+    <h3>BIG BOY</h3>
+    <p class="card-text">
+      Pure performance for the street — tuned suspension, rear active wing, and instant torque.
+    </p>
+    <ul class="card-specs">
+      <li>0‑100 km/h in 2.9s</li>
+      <li>Top speed 320 km/h</li>
+      <li>Dual‑motor AWD</li>
+    </ul>
+    <button class="card-btn">AMG G-63</button>
+        <!-- Slide 4 -->
+        <article class="card">
+  <a href="https://www.lamborghini.com/en-en/models/revuelto#val-ht" style="text-decoration: none; color: inherit; display: block;">
+    <div class="card-tag">XR‑01</div>
+    <img src="Top Lambo.jpg" alt="XR‑01 GTsports car" class="card-img">
+    <h3>MC Queen </h3>
+    <p class="card-text">
+      Pure performance for the street — tuned suspension, rear active wing, and instant torque.
+    </p>
+    <ul class="card-specs">
+      <li>0‑100 km/h in 2.9s</li>
+      <li>Top speed 320 km/h</li>
+      <li>Dual‑motor AWD</li>
+    </ul>
+    <button class="card-btn"> Revuelto 63</button>
+      </div>
+
+      <button class="carousel-btn next" id="next-btn">&#10095;</button>
+    </div>
+
+    <div class="carousel-dots" id="carousel-dots"></div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="section-heading">
+      <p class="eyebrow">Engineered to thrill</p>
+      <h2>Core Features</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>Electric Powertrain</h3>
+        <p>
+          Dual performance motors deliver instant torque with zero lag and razor‑sharp throttle response.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>Adaptive Aero</h3>
+        <p>
+          Active spoilers, vents, and diffusers dynamically shape airflow for max grip at any speed.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>Smart Cabin</h3>
+        <p>
+          Driver‑centric cockpit with AR HUD, haptic feedback wheel, and over‑the‑air upgrades.
+        </p>
+      </div>
+      <div class="feature-card">
+        <h3>Track Intelligence</h3>
+        <p>
+          Lap telemetry, tire temperature monitoring, and real‑time coaching built into the dash.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div>
+        <p class="eyebrow">Ready to feel the speed?</p>
+        <h2>  Welcome to your Garage</h2>
+        <p class="contact-text">
+          Limited early‑access slots available in select cities. Feel your Midnight Motive! 
+        </p>
+      </div>
+      <form class="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="RMK" required />
+          <input type="email" placeholder="RACE TRACK" required />
+        </div>
+        <div class="form-row">
+          <input type="text" placeholder="City" />
+          <input type="tel" placeholder="VEHICLE NO" />
+        </div>
+        <textarea rows="3" placeholder="Preferred date / track / notes"></textarea>
+        <button type="submit" class="btn primary full">Ready to Race...</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 VelocityXR. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Support</a>
+    </div>
+  </footer>
+
+  <script src="phase3.js"></script>
+</body>
+</html>
+:root {
+  --bg: #050714;
+  --bg-alt: #080a1a;
+  --accent: #ff2954;
+  --accent-soft: rgba(255, 41, 84, 0.2);
+  --text: #f5f7ff;
+  --muted: #9ca3c7;
+  --card-bg: rgba(15, 17, 40, 0.85);
+  --border: rgba(255, 255, 255, 0.08);
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --shadow-soft: 0 18px 45px rgba(0, 0, 0, 0.4);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top left, #1a1035 0, #050714 45%, #01010a 100%);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Layout utilities */
+
+section {
+  padding: 5rem min(8vw, 5rem);
+}
+
+.section-heading {
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(2.6rem, 4vw, 3.6rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 3vw, 2.5rem);
+}
+
+p {
+  font-size: 0.98rem;
+  color: var(--muted);
+}
+
+/* Header */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem min(8vw, 5rem);
+  backdrop-filter: blur(16px);
+  background: linear-gradient(to bottom, rgba(5, 7, 20, 0.95), rgba(5, 7, 20, 0.6));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a,
+.nav-mobile a {
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: var(--muted);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav a:hover,
+.nav-mobile a:hover {
+  color: var(--accent);
+  transform: translateY(-1px);
+}
+
+/* Mobile nav toggle */
+
+.menu-btn {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-btn span {
+  width: 20px;
+  height: 2px;
+  background: var(--text);
+  border-radius: 999px;
+}
+
+.nav-mobile {
+  display: none;
+}
+
+/* Hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 3.5rem;
+  padding-top: 4rem;
+  padding-bottom: 4.5rem;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 540px;
+}
+
+.tagline {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.hero-text {
+  margin-top: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  border-radius: 999px;
+  padding: 0.8rem 1.6rem;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #ff4b6a, #ff2954);
+  border-color: transparent;
+  box-shadow: 0 15px 30px rgba(255, 41, 84, 0.35);
+}
+
+.btn.primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 20px 45px rgba(255, 41, 84, 0.5);
+}
+
+.btn.ghost {
+  background: rgba(15, 17, 40, 0.8);
+}
+
+.btn.ghost:hover {
+  background: rgba(25, 28, 60, 0.9);
+}
+
+.btn.full {
+  width: 100%;
+}
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat .value {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.stat .label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+/* Hero visual */
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("car1.png");
+  background-size:auto
+  ;    /* fill area nicely */
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 260px;
+}
+
+.glass-card {
+  position: relative;
+  background: linear-gradient(135deg, rgba(18, 22, 48, 0.9), rgba(7, 8, 26, 0.9));
+  border-radius: var(--radius-lg);
+  padding: 1.8rem 1.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow-soft);
+  width: 100%;
+  max-width: 360px;
+  overflow: hidden;
+}
+
+.car-highlight .pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--muted);
+  margin-bottom: 0.9rem;
+}
+
+.car-highlight h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.car-highlight p {
+  font-size: 0.85rem;
+}
+
+.mini-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.3rem;
+}
+
+.mini-stats span {
+  font-size: 0.72rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--muted);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glow {
+  position: absolute;
+  inset: auto -30% -50%;
+  height: 200px;
+  background: radial-gradient(circle at top, rgba(255, 41, 84, 0.8), transparent 65%);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.hero-orbit {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 999px;
+  border: 1px dashed rgba(255, 255, 255, 0.08);
+  opacity: 0.25;
+  animation: spin 18s linear infinite;
+}
+
+.hero-orbit-2 {
+  width: 520px;
+  height: 520px;
+  animation-duration: 26s;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Models / Carousel */
+
+.models {
+  background: radial-gradient(circle at top, #12122a 0, #080817 55%, #050714 100%);
+}
+
+.carousel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.45s ease;
+}
+
+.card {
+  min-width: min(280px, 90vw);
+  margin: 0 0.75rem;
+  background: var(--card-bg);
+  border-radius: var(--radius-md);
+  padding: 1.6rem 1.4rem;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  background: radial-gradient(circle at top left, rgba(255, 41, 84, 0.18), transparent 55%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card-tag {
+  display: inline-flex;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--muted);
+  margin-bottom: 0.9rem;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.card-tag.accent {
+  border-color: rgba(255, 41, 84, 0.7);
+  color: var(--accent);
+}
+
+.card h3 {
+  margin-bottom: 0.4rem;
+}
+
+.card-text {
+  font-size: 0.88rem;
+  margin-bottom: 1.1rem;
+}
+
+.card-specs {
+  list-style: none;
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 1.3rem;
+}
+
+.card-specs li + li {
+  margin-top: 0.3rem;
+}
+
+.card-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1.1rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  background: var(--accent-soft);
+  color: var(--text);
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: background 0.18s ease, transform 0.15s ease;
+}
+
+.card-btn:hover {
+  background: rgba(255, 41, 84, 0.35);
+  transform: translateY(-1px);
+}
+
+.carousel-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(7, 9, 25, 0.9);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.carousel-btn:hover {
+  background: rgba(20, 25, 55, 1);
+  transform: translateY(-1px);
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-top: 1.8rem;
+}
+
+.carousel-dots button {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.22);
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, width 0.15s ease;
+}
+
+.carousel-dots button.active {
+  width: 18px;
+  background: var(--accent);
+}
+
+/* Features */
+
+.features-grid {
+  display: grid;
+  gap: 1.4rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  padding: 1.5rem 1.3rem;
+  background: rgba(9, 10, 26, 0.95);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.feature-card h3 {
+  font-size: 1.02rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Contact */
+
+.contact {
+  padding-bottom: 4rem;
+}
+
+.contact-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  background: linear-gradient(135deg, rgba(18, 20, 48, 0.98), rgba(5, 8, 24, 0.96));
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr);
+  gap: 2.5rem;
+}
+
+.contact-text {
+  margin-top: 0.7rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 0.9rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  background: rgba(3, 5, 18, 0.9);
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 0.75rem 1rem;
+  font-family: inherit;
+  color: var(--text);
+  font-size: 0.88rem;
+  outline: none;
+  transition: border 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+textarea {
+  border-radius: 16px;
+  resize: vertical;
+  min-height: 90px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(156, 163, 199, 0.7);
+}
+
+input:focus,
+textarea:focus {
+  border-color: rgba(255, 41, 84, 0.75);
+  box-shadow: 0 0 0 1px rgba(255, 41, 84, 0.7);
+}
+
+/* Footer */
+
+.footer {
+  padding: 1.8rem min(8vw, 5rem) 2.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.footer-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+/* Responsive */
+
+@media (max-width: 960px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-visual {
+    order: -1;
+    margin-bottom: 1rem;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-inner {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+
+  .menu-btn {
+    display: flex;
+  }
+
+  .nav-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0.9rem min(8vw, 5rem) 1.1rem;
+    background: rgba(5, 7, 20, 0.98);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.22s ease, opacity 0.22s ease;
+  }
+
+  .nav-mobile.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  section {
+    padding-inline: 1.4rem;
+  }
+
+  .carousel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .carousel-btn {
+    display: none;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 540px) {
+  .hero-stats {
+    gap: 1rem;
+  }
+
+  .features-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+// Mobile nav toggle
+const menuBtn = document.getElementById("menu-btn");
+const navMobile = document.getElementById("nav-mobile");
+
+menuBtn.addEventListener("click", () => {
+  navMobile.classList.toggle("open");
+});
+
+// Close mobile nav when clicking a link
+navMobile.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navMobile.classList.remove("open");
+  });
+});
+
+// Carousel logic
+const track = document.getElementById("carousel-track");
+const slides = Array.from(track.children);
+const prevBtn = document.getElementById("prev-btn");
+const nextBtn = document.getElementById("next-btn");
+const dotsNav = document.getElementById("carousel-dots");
+
+let currentIndex = 0;
+
+// Create dots based on slide count
+slides.forEach((_slide, index) => {
+  const dot = document.createElement("button");
+  if (index === 0) dot.classList.add("active");
+  dotsNav.appendChild(dot);
+});
+
+const dots = Array.from(dotsNav.children);
+
+function updateCarousel(index) {
+  const slideWidth = slides[0].getBoundingClientRect().width;
+  track.style.transform = `translateX(-${slideWidth * index + 0}px)`;
+
+  dots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === index);
+  });
+
+  currentIndex = index;
+}
+
+nextBtn.addEventListener("click", () => {
+  const nextIndex = (currentIndex + 1) % slides.length;
+  updateCarousel(nextIndex);
+});
+
+prevBtn.addEventListener("click", () => {
+  const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+  updateCarousel(prevIndex);
+});
+
+// Dot navigation
+dots.forEach((dot, index) => {
+  dot.addEventListener("click", () => updateCarousel(index));
+});
+
+// Optional auto-play
+let autoPlay = true;
+let autoPlayInterval = 6000;
+
+if (autoPlay) {
+  setInterval(() => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    updateCarousel(nextIndex);
+  }, autoPlayInterval);
+}
+// Mobile nav toggle
+const menuBtn = document.getElementById("menu-btn");
+const navMobile = document.getElementById("nav-mobile");
+
+menuBtn.addEventListener("click", () => {
+  navMobile.classList.toggle("open");
+});
+
+// Close mobile nav when clicking a link
+navMobile.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navMobile.classList.remove("open");
+  });
+});
+
+// Carousel logic
+const track = document.getElementById("carousel-track");
+const slides = Array.from(track.children);
+const prevBtn = document.getElementById("prev-btn");
+const nextBtn = document.getElementById("next-btn");
+const dotsNav = document.getElementById("carousel-dots");
+
+let currentIndex = 0;
+
+// Create dots based on slide count
+slides.forEach((_slide, index) => {
+  const dot = document.createElement("button");
+  if (index === 0) dot.classList.add("active");
+  dotsNav.appendChild(dot);
+});
+
+const dots = Array.from(dotsNav.children);
+
+function updateCarousel(index) {
+  const slideWidth = slides[0].getBoundingClientRect().width;
+  track.style.transform = `translateX(-${slideWidth * index + 0}px)`;
+
+  dots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === index);
+  });
+
+  currentIndex = index;
+}
+
+nextBtn.addEventListener("click", () => {
+  const nextIndex = (currentIndex + 1) % slides.length;
+  updateCarousel(nextIndex);
+});
+
+prevBtn.addEventListener("click", () => {
+  const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+  updateCarousel(prevIndex);
+});
+
+// Dot navigation
+dots.forEach((dot, index) => {
+  dot.addEventListener("click", () => updateCarousel(index));
+});
+
+// Optional auto-play
+let autoPlay = true;
+let autoPlayInterval = 6000;
+
+if (autoPlay) {
+  setInterval(() => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    updateCarousel(nextIndex);
+  }, autoPlayInterval);
+}
+// Mobile nav toggle
+const menuBtn = document.getElementById("menu-btn");
+const navMobile = document.getElementById("nav-mobile");
+
+menuBtn.addEventListener("click", () => {
+  navMobile.classList.toggle("open");
+});
+
+// Close mobile nav when clicking a link
+navMobile.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navMobile.classList.remove("open");
+  });
+});
+
+// Carousel logic
+const track = document.getElementById("carousel-track");
+const slides = Array.from(track.children);
+const prevBtn = document.getElementById("prev-btn");
+const nextBtn = document.getElementById("next-btn");
+const dotsNav = document.getElementById("carousel-dots");
+
+let currentIndex = 0;
+
+// Create dots based on slide count
+slides.forEach((_slide, index) => {
+  const dot = document.createElement("button");
+  if (index === 0) dot.classList.add("active");
+  dotsNav.appendChild(dot);
+});
+
+const dots = Array.from(dotsNav.children);
+
+function updateCarousel(index) {
+  const slideWidth = slides[0].getBoundingClientRect().width;
+  track.style.transform = `translateX(-${slideWidth * index + 0}px)`;
+
+  dots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === index);
+  });
+
+  currentIndex = index;
+}
+
+nextBtn.addEventListener("click", () => {
+  const nextIndex = (currentIndex + 1) % slides.length;
+  updateCarousel(nextIndex);
+});
+
+prevBtn.addEventListener("click", () => {
+  const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+  updateCarousel(prevIndex);
+});
+
+// Dot navigation
+dots.forEach((dot, index) => {
+  dot.addEventListener("click", () => updateCarousel(index));
+});
+
+// Optional auto-play
+let autoPlay = true;
+let autoPlayInterval = 6000;
+
+if (autoPlay) {
+  setInterval(() => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    updateCarousel(nextIndex);
+  }, autoPlayInterval);
+}
+// Mobile nav toggle
+const menuBtn = document.getElementById("menu-btn");
+const navMobile = document.getElementById("nav-mobile");
+
+menuBtn.addEventListener("click", () => {
+  navMobile.classList.toggle("open");
+});
+
+// Close mobile nav when clicking a link
+navMobile.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navMobile.classList.remove("open");
+  });
+});
+
+// Carousel logic
+const track = document.getElementById("carousel-track");
+const slides = Array.from(track.children);
+const prevBtn = document.getElementById("prev-btn");
+const nextBtn = document.getElementById("next-btn");
+const dotsNav = document.getElementById("carousel-dots");
+
+let currentIndex = 0;
+
+// Create dots based on slide count
+slides.forEach((_slide, index) => {
+  const dot = document.createElement("button");
+  if (index === 0) dot.classList.add("active");
+  dotsNav.appendChild(dot);
+});
+
+const dots = Array.from(dotsNav.children);
+
+function updateCarousel(index) {
+  const slideWidth = slides[0].getBoundingClientRect().width;
+  track.style.transform = `translateX(-${slideWidth * index + 0}px)`;
+
+  dots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === index);
+  });
+
+  currentIndex = index;
+}
+
+nextBtn.addEventListener("click", () => {
+  const nextIndex = (currentIndex + 1) % slides.length;
+  updateCarousel(nextIndex);
+});
+
+prevBtn.addEventListener("click", () => {
+  const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+  updateCarousel(prevIndex);
+});
+
+// Dot navigation
+dots.forEach((dot, index) => {
+  dot.addEventListener("click", () => updateCarousel(index));
+});
+
+// Optional auto-play
+let autoPlay = true;
+let autoPlayInterval = 6000;
+
+if (autoPlay) {
+  setInterval(() => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    updateCarousel(nextIndex);
+  }, autoPlayInterval);
+}
+// Mobile nav toggle
+const menuBtn = document.getElementById("menu-btn");
+const navMobile = document.getElementById("nav-mobile");
+
+menuBtn.addEventListener("click", () => {
+  navMobile.classList.toggle("open");
+});
+
+// Close mobile nav when clicking a link
+navMobile.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navMobile.classList.remove("open");
+  });
+});
+
+// Carousel logic
+const track = document.getElementById("carousel-track");
+const slides = Array.from(track.children);
+const prevBtn = document.getElementById("prev-btn");
+const nextBtn = document.getElementById("next-btn");
+const dotsNav = document.getElementById("carousel-dots");
+
+let currentIndex = 0;
+
+// Create dots based on slide count
+slides.forEach((_slide, index) => {
+  const dot = document.createElement("button");
+  if (index === 0) dot.classList.add("active");
+  dotsNav.appendChild(dot);
+});
+
+const dots = Array.from(dotsNav.children);
+
+function updateCarousel(index) {
+  const slideWidth = slides[0].getBoundingClientRect().width;
+  track.style.transform = `translateX(-${slideWidth * index + 0}px)`;
+
+  dots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === index);
+  });
+
+  currentIndex = index;
+}
+
+nextBtn.addEventListener("click", () => {
+  const nextIndex = (currentIndex + 1) % slides.length;
+  updateCarousel(nextIndex);
+});
+
+prevBtn.addEventListener("click", () => {
+  const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+  updateCarousel(prevIndex);
+});
+
+// Dot navigation
+dots.forEach((dot, index) => {
+  dot.addEventListener("click", () => updateCarousel(index));
+});
+
+// Optional auto-play
+let autoPlay = true;
+let autoPlayInterval = 6000;
+
+if (autoPlay) {
+  setInterval(() => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    updateCarousel(nextIndex);
+  }, autoPlayInterval);
+}
+v// Mobile nav toggle
+const menuBtn = document.getElementById("menu-btn");
+const navMobile = document.getElementById("nav-mobile");
+
+menuBtn.addEventListener("click", () => {
+  navMobile.classList.toggle("open");
+});
+
+// Close mobile nav when clicking a link
+navMobile.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navMobile.classList.remove("open");
+  });
+});
+
+// Carousel logic
+const track = document.getElementById("carousel-track");
+const slides = Array.from(track.children);
+const prevBtn = document.getElementById("prev-btn");
+const nextBtn = document.getElementById("next-btn");
+const dotsNav = document.getElementById("carousel-dots");
+
+let currentIndex = 0;
+
+// Create dots based on slide count
+slides.forEach((_slide, index) => {
+  const dot = document.createElement("button");
+  if (index === 0) dot.classList.add("active");
+  dotsNav.appendChild(dot);
+});
+
+const dots = Array.from(dotsNav.children);
+
+function updateCarousel(index) {
+  const slideWidth = slides[0].getBoundingClientRect().width;
+  track.style.transform = `translateX(-${slideWidth * index + 0}px)`;
+
+  dots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === index);
+  });
+
+  currentIndex = index;
+}
+
+nextBtn.addEventListener("click", () => {
+  const nextIndex = (currentIndex + 1) % slides.length;
+  updateCarousel(nextIndex);
+});
+
+prevBtn.addEventListener("click", () => {
+  const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+  updateCarousel(prevIndex);
+});
+
+// Dot navigation
+dots.forEach((dot, index) => {
+  dot.addEventListener("click", () => updateCarousel(index));
+});
+
+// Optional auto-play
+let autoPlay = true;
+let autoPlayInterval = 6000;
+
+if (autoPlay) {
+  setInterval(() => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    updateCarousel(nextIndex);
+  }, autoPlayInterval);
+}
+// Mobile nav toggle
+const menuBtn = document.getElementById("menu-btn");
+const navMobile = document.getElementById("nav-mobile");
+
+menuBtn.addEventListener("click", () => {
+  navMobile.classList.toggle("open");
+});
+
+// Close mobile nav when clicking a link
+navMobile.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navMobile.classList.remove("open");
+  });
+});
+
+// Carousel logic
+const track = document.getElementById("carousel-track");
+const slides = Array.from(track.children);
+const prevBtn = document.getElementById("prev-btn");
+const nextBtn = document.getElementById("next-btn");
+const dotsNav = document.getElementById("carousel-dots");
+
+let currentIndex = 0;
+
+// Create dots based on slide count
+slides.forEach((_slide, index) => {
+  const dot = document.createElement("button");
+  if (index === 0) dot.classList.add("active");
+  dotsNav.appendChild(dot);
+});
+
+const dots = Array.from(dotsNav.children);
+
+function updateCarousel(index) {
+  const slideWidth = slides[0].getBoundingClientRect().width;
+  track.style.transform = `translateX(-${slideWidth * index + 0}px)`;
+
+  dots.forEach((dot, i) => {
+    dot.classList.toggle("active", i === index);
+  });
+
+  currentIndex = index;
+}
+
+nextBtn.addEventListener("click", () => {
+  const nextIndex = (currentIndex + 1) % slides.length;
+  updateCarousel(nextIndex);
+});
+
+prevBtn.addEventListener("click", () => {
+  const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+  updateCarousel(prevIndex);
+});
+
+// Dot navigation
+dots.forEach((dot, index) => {
+  dot.addEventListener("click", () => updateCarousel(index));
+});
+
+// Optional auto-play
+let autoPlay = true;
+let autoPlayInterval = 6000;
+
+if (autoPlay) {
+  setInterval(() => {
+    const nextIndex = (currentIndex + 1) % slides.length;
+    updateCarousel(nextIndex);
+  }, autoPlayInterval);
+}
